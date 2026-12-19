@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dhqu3tit1i7jn"]
+
+[ext_resource type="Script" uid="uid://357v5nk53jw" path="res://node_2d.gd" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://dvkj6ua13kx12" path="res://New Piskel.png" id="2_0e48y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y32ns"]
+size = Vector2(67, 32)
+
+[node name="Node2D" type="CharacterBody2D" unique_id=245784919]
+script = ExtResource("1_wtcfe")
+
+[node name="ColorRect" type="Sprite2D" parent="." unique_id=1008049786]
+position = Vector2(24.499998, 20.500002)
+scale = Vector2(3.71875, 3.2187502)
+texture = ExtResource("2_0e48y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=843149402]
+position = Vector2(15, 13)
+shape = SubResource("RectangleShape2D_y32ns")

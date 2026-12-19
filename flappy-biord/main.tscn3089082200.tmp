@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dheiuhhg8xq6r"]
+
+[ext_resource type="Script" uid="uid://daoh1yadd1t3x" path="res://background.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dhqu3tit1i7jn" path="res://node_2d.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://bxnlnvmpsldr5" path="res://ground.gd" id="2_1bvp3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(69.5, 323.25)
+
+[node name="Main" type="Node2D" unique_id=1154920286]
+
+[node name="Background" type="Node2D" parent="." unique_id=2081993827]
+script = ExtResource("1_h2yge")
+
+[node name="Ground" type="Node2D" parent="." unique_id=1321171309]
+position = Vector2(128, 0)
+script = ExtResource("2_1bvp3")
+
+[node name="Bird" parent="." unique_id=245784919 instance=ExtResource("1_ig7tw")]
+position = Vector2(128, 100)
+
+[node name="PipeTimer" type="Timer" parent="." unique_id=1241802879]
+
+[node name="Pipes" type="Area2D" parent="." unique_id=772707569]
+
+[node name="ColorRect" type="ColorRect" parent="Pipes" unique_id=762990577]
+offset_left = 302.0
+offset_top = 4.0
+offset_right = 377.0
+offset_bottom = 136.0
+
+[node name="ColorRect2" type="ColorRect" parent="Pipes" unique_id=1856851308]
+offset_left = 306.0
+offset_top = 282.0
+offset_right = 379.0
+offset_bottom = 613.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pipes" unique_id=973076327]
+position = Vector2(339, -27)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Pipes" unique_id=628979571]
+position = Vector2(338, 449.625)
+shape = SubResource("RectangleShape2D_h2yge")

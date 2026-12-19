@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bicorvhvptxqc"]
+
+[ext_resource type="Script" uid="uid://xnh71sykn5pj" path="res://score.gd" id="1_4nh4k"]
+[ext_resource type="Texture2D" uid="uid://okyamn2bv1x4" path="res://download.png" id="1_tpdqf"]
+
+[node name="Gameover" type="Node2D" unique_id=1373497524]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1403759365]
+position = Vector2(575.99994, 324.49997)
+scale = Vector2(7.756756, 4.3310814)
+texture = ExtResource("1_tpdqf")
+
+[node name="score2" type="RichTextLabel" parent="." unique_id=851698349]
+offset_left = 292.0
+offset_top = 19.0
+offset_right = 845.0
+offset_bottom = 123.0
+theme_override_font_sizes/normal_font_size = 75
+text = "Game Over"
+horizontal_alignment = 1
+
+[node name="score" type="RichTextLabel" parent="." unique_id=1419733314]
+offset_left = 6.0
+offset_top = 7.0
+offset_right = 190.0
+offset_bottom = 111.0
+theme_override_font_sizes/normal_font_size = 75
+text = "0"
+horizontal_alignment = 1
+script = ExtResource("1_4nh4k")
